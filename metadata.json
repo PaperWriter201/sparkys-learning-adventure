@@ -1,0 +1,7 @@
+{
+  "name": "Sparky's Learning Adventure",
+  "description": "An interactive, AI-powered learning platform for elementary students (Grades 1-5) featuring gamified progress tracking, creative lessons, and a friendly AI tutor.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
